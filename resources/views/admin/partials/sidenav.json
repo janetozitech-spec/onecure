@@ -1,0 +1,165 @@
+{
+    "dashboard": {
+        "name": "Dashboard",
+        "route": "admin.dashboard",
+        "active_key": "admin.dashboard",
+        "icon": "fas fa-tachometer-alt",
+        "permissions": "1"
+    },
+    "plans": {
+        "name": "Plans",
+        "route": "admin.plan.index",
+        "active_key": "admin.plan*",
+        "icon": "fas fa-list",
+        "permissions": "2"
+    },
+    "board": {
+        "name": "Manage Board",
+        "route": "admin.board.index",
+        "active_key": "admin.board*",
+        "icon": "fas fa-border-none",
+        "permissions": "3"
+    },
+    "recharge": {
+        "name": "Recharge Pin",
+        "route": "admin.recharge.index",
+        "active_key": "admin.recharge*",
+        "icon": "fas fa-comment-dollar",
+        "permissions": "4"
+    },
+    "product": {
+        "name": "Manage product",
+        "route": "admin.product.index",
+        "active_key": "admin.product*",
+        "icon": "las la-tshirt",
+        "permissions": "10"
+    },
+    "orders":{
+        "name":"Manage Orders",
+        "route":"admin.order.index",
+        "active_key":"admin.order*",
+        "icon":"las la-shopping-cart",
+        "action_key": [
+            "pending_order",
+            "rejected_order"
+        ]
+    },
+    "users": {
+        "name": "Users",
+        "route": "admin.users.all",
+        "active_key": "admin.users*",
+        "action_key": [
+            "email_unverified_users_count",
+            "sms_unverified_users_count"
+        ],
+        "icon": "fas fa-users",
+        "permissions": "5"
+    },
+    "gateway": {
+        "name": "Deposit Methods",
+        "route": "admin.gateway.automatic.index",
+        "active_key": "admin.gateway*",
+        "icon": "fas fa-money-check-alt",
+        "permissions": "6"
+    },
+    "deposit": {
+        "name": "Deposits",
+        "route": "admin.deposit.list",
+        "active_key": "admin.deposit*",
+        "action_key": [
+            "pending_deposits_count"
+        ],
+        "icon": "fas fas fa-coins",
+        "permissions": "7"
+    },
+    "withdraw": {
+        "name": "Withdraw Methods",
+        "route": "admin.withdrawal.method.index",
+        "active_key": "admin.withdrawal.method.index",
+        "icon": "fas fa-file-invoice-dollar",
+        "permissions": "8"
+    },
+    "withdrawals": {
+        "name": "Withdrawals",
+        "route": "admin.withdraw.log",
+        "active_key": "admin.withdraw.*",
+        "action_key": [
+            "pending_withdraw_count"
+        ],
+        "icon": "fas fa-hand-holding-usd",
+        "permissions": "9"
+    },
+    "role": {
+        "name": "Manage Role",
+        "route": "admin.role.index",
+        "active_key": "admin.role.*",
+        "icon": "las la-users-cog",
+        "permissions": "99"
+    },
+    "support": {
+        "name": "Support Tickets",
+        "route": "admin.ticket",
+        "active_key": "admin.ticket*",
+        "action_key": [
+            "pending_ticket_count"
+        ],
+        "icon": "fas fa-headset",
+        "permissions": "11"
+    },
+    "report": {
+        "name": "Reports",
+        "route": "admin.report.transaction",
+        "active_key": "admin.report*",
+        "icon": "fas fa-chart-line",
+        "permissions": "12"
+    },
+    "subscribe": {
+        "name": "Subscribers",
+        "route": "admin.subscriber.index",
+        "active_key": "admin.subscriber.index",
+        "icon": "far fa-address-card",
+        "permissions": "13"
+    },
+    "settings": {
+        "name": "System Settings",
+        "route": "admin.setting.index",
+        "active_key": "admin.setting*",
+        "icon": "fas fa-cogs",
+        "permissions": "14"
+    },
+    "notification": {
+        "name": "Notification Settings",
+        "route": "admin.notification.global",
+        "active_key": "admin.notification*",
+        "icon": "far fa-bell",
+        "permissions": "15"
+    },
+    "frontend": {
+        "name": "Frontend Settings",
+        "route": "admin.frontend.manage.pages",
+        "active_key": "admin.frontend*",
+        "icon": "fas fa-palette",
+        "permissions": "16"
+    },
+    "extension": {
+        "name": "Update & Extensions",
+        "route": "admin.extension.templates",
+        "active_key": "admin.extension*",
+        "icon": "fas fa-puzzle-piece",
+        "permissions": "17"
+    },
+    "system": {
+        "name": "System",
+        "route": "admin.system.info",
+        "active_key": "admin.system*",
+        "icon": "fas fa-fire-alt",
+        "permissions": "18"
+    },
+    "logout": {
+        "name": "Logout",
+        "route": "admin.logout",
+        "active_key": "admin.logout",
+        "icon": "fas fa-sign-out-alt",
+        "permissions": "19"
+    }
+}

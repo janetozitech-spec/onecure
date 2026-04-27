@@ -1,0 +1,443 @@
+{
+	"user": [
+		{
+			"name": "All",
+			"route": "admin.users.all",
+			"icon": "las la-users",
+			"permission": "5"
+		},
+		{
+			"name": "Active",
+			"route": "admin.users.active",
+			"icon": "las la-user-check",
+			"permission": "5.1"
+		},
+		{
+			"name": "Stockiest",
+			"route": "admin.users.stockiest",
+			"icon": "las la-user-tag",
+			"permission": "5.1"
+		},
+		{
+			"name": "Banned",
+			"route": "admin.users.banned",
+			"icon": "las la-user-slash",
+			"permission": "5.2",
+			"action_key": "banned_users_count"
+		},
+		{
+			"name": "Email Unverified",
+			"route": "admin.users.email.unverified",
+			"icon": "las la-comment-slash",
+			"permission": "5.3",
+			"action_key": "email_unverified_users_count"
+		},
+		{
+			"name": "SMS Unverified",
+			"route": "admin.users.sms.unverified",
+			"icon": "las la-phone-slash",
+			"permission": "5.4",
+			"action_key": "sms_unverified_users_count"
+		},
+		{
+			"name": "With Balance",
+			"route": "admin.users.with.balance",
+			"icon": "las la-coins",
+			"permission": "5.5"
+		},
+		{
+			"name": "Free",
+			"route": "admin.users.free",
+			"icon": "las la-user-tag",
+			"permission": "5.6"
+		},
+		{
+			"name": "Notification to All",
+			"route": "admin.users.notification.all",
+			"icon": "las la-mail-bulk",
+			"permission": "5.7"
+		},
+		{
+			"name": "Never Sponsor",
+			"route": "admin.users.never.sponsor",
+			"icon": "las la-user-friends",
+			"permission": "5.9"
+		}
+	],
+	"order": [
+		{
+			"name": "All Orders",
+			"route": "admin.order.index",
+			"icon": "las la-list-alt",
+			"permission": "5.3"
+		},
+		{
+			"name": "Pending Order",
+			"route": "admin.order.pending",
+			"icon": "las la-spinner",
+			"permission": "5.3",
+			"action_key": "pending_order"
+		},
+		{
+			"name": "Rejected Order",
+			"route": "admin.order.rejected",
+			"icon": "las la-times-circle",
+			"permission": "5.4",
+			"action_key": "rejected_order"
+		},
+		{
+			"name": "Completed Order",
+			"route": "admin.order.completed",
+			"icon": "las la-check-circle",
+			"permission": "5.3"
+		}
+	],
+	"withdraw": [
+		{
+			"name": "All",
+			"route": "admin.withdraw.log",
+			"extra_route": [
+				"admin.users.withdrawals"
+			],
+			"icon": "las la-clipboard-list",
+			"permission": "9"
+		},
+		{
+			"name": "Pending",
+			"route": "admin.withdraw.pending",
+			"action_key": "pending_withdraw_count",
+			"icon": "lar la-pause-circle",
+			"permission": "9.2"
+		},
+		{
+			"name": "Successful",
+			"route": "admin.withdraw.approved",
+			"icon": "las la-check-circle",
+			"permission": "9.3"
+		},
+		{
+			"name": "Rejected",
+			"route": "admin.withdraw.rejected",
+			"icon": "las la-ban",
+			"permission": "9.4"
+		}
+	],
+	"role": [
+		{
+			"name": "Role Permission",
+			"route": "admin.role.index",
+			"icon": "las la-user-check",
+			"permission": "10"
+		},
+		{
+			"name": "Mange Staff",
+			"route": "admin.role.staff",
+			"icon": "las la-users",
+			"permission": "10.3"
+		}
+	],
+	"product": [
+		{
+			"name": "All Product",
+			"route": "admin.product.index",
+			"icon": "las la-tshirt",
+			"permission": "10"
+		},
+		{
+			"name": "Active Product",
+			"route": "admin.product.active",
+			"icon": "las la-check-circle",
+			"permission": "10"
+		},
+		{
+			"name": "Inactive Product",
+			"route": "admin.product.inactive",
+			"icon": "las la-times-circle",
+			"permission": "10"
+		}
+	],
+	"support": [
+		{
+			"name": "All",
+			"route": "admin.ticket",
+			"icon": "las la-clipboard-list",
+			"permission": "11"
+		},
+		{
+			"name": "Pending",
+			"route": "admin.ticket.pending",
+			"action_key": "pending_ticket_count",
+			"icon": "las la-pause-circle",
+			"permission": "11.1"
+		},
+		{
+			"name": "Closed",
+			"route": "admin.ticket.closed",
+			"icon": "las la-times-circle",
+			"permission": "11.2"
+		}
+	],
+	"gateway": [
+		{
+			"name": "Automated",
+			"route": "admin.gateway.automatic.index",
+			"icon": "las la-magic",
+			"permission": "6"
+		},
+		{
+			"name": "Manual",
+			"route": "admin.gateway.manual.index",
+			"icon": "las la-pen-nib",
+			"permission": "6.3"
+		}
+	],
+	"deposit": [
+		{
+			"name": "All",
+			"route": "admin.deposit.list",
+			"extra_route": [
+				"admin.users.deposits"
+			],
+			"icon": "las la-clipboard-list",
+			"permission": "7"
+		},
+		{
+			"name": "Pending",
+			"route": "admin.deposit.pending",
+			"action_key": "pending_deposits_count",
+			"icon": "lar la-pause-circle",
+			"permission": "7.1"
+		},
+		{
+			"name": "Successful",
+			"route": "admin.deposit.successful",
+			"icon": "las la-check-circle",
+			"permission": "7.2"
+		},
+		{
+			"name": "Rejected",
+			"route": "admin.deposit.rejected",
+			"icon": "las la-ban",
+			"permission": "7.4"
+		}
+	],
+	"report": [
+		{
+			"name": "Transactions",
+			"route": "admin.report.transaction",
+			"extra_route": [
+				"admin.report.transaction.search"
+			],
+			"icon": "las la-exchange-alt",
+			"permission": "12"
+		},
+		{
+			"name": "Referral Commissions",
+			"route": "admin.report.referral.commission",
+			"icon": "las la-link",
+			"permission": "12.1"
+		},
+		{
+			"name": "Tree Commissions",
+			"route": "admin.report.tree.commission",
+			"icon": "las la-tree",
+			"permission": "12.2"
+		},
+		{
+			"name": "Logins",
+			"route": "admin.report.login.history",
+			"extra_route": [
+				"admin.report.login.ipHistory"
+			],
+			"icon": "las la-list-alt",
+			"permission": "12.3"
+		},
+		{
+			"name": "Email",
+			"route": "admin.report.email.history",
+			"icon": "las la-envelope-open-text",
+			"permission": "12.4"
+		},
+		{
+			"name": "SMS",
+			"route": "admin.report.sms.history",
+			"icon": "las la-sms",
+			"permission": "12.5"
+		},
+		{
+			"name": "Telegram",
+			"route": "admin.report.telegram.history",
+			"icon": "lab la-telegram-plane",
+			"permission": "12.6"
+		}
+	],
+	"setting": [
+		{
+			"name": "General",
+			"route": "admin.setting.index",
+			"icon": "las la-cog",
+			"permission": "14"
+		},
+		{
+			"name": "Logo & Favicon",
+			"route": "admin.setting.logo.icon",
+			"icon": "las la-photo-video",
+			"permission": "14.2"
+		},
+		{
+			"name": "SEO",
+			"route": "admin.setting.seo",
+			"icon": "lab la-searchengin",
+			"permission": "14.4"
+		},
+		{
+			"name": "Cookie Policy",
+			"route": "admin.setting.cookie",
+			"icon": "las la-cookie-bite",
+			"permission": "14.6"
+		},
+		{
+			"name": "Captcha",
+			"route": "admin.setting.captcha",
+			"icon": "las la-fingerprint",
+			"permission": "14.8"
+		},
+		{
+			"name": "Language",
+			"route": "admin.setting.language.manage",
+			"extra_route": [
+				"admin.setting.language.key"
+			],
+			"icon": "las la-language",
+			"permission": "14.10"
+		},
+		{
+			"name": "Custom Assets",
+			"route": "admin.setting.custom.assets",
+			"icon": "las la-code",
+			"permission": "14.13"
+		},
+		{
+			"name": "Matching Bonus",
+			"route": "admin.setting.matching.bonus",
+			"icon": "las la-dollar-sign",
+			"permission": "14.15"
+		}
+	],
+	"frontend": [
+		{
+			"name": "Pages",
+			"route": "admin.frontend.manage.pages",
+			"icon": "lar la-file-alt",
+			"permission": "16"
+		},
+		{
+			"name": "Sections",
+			"route": "admin.frontend.manage.section.all",
+			"icon": "lab la-stack-exchange",
+			"permission": "16.2"
+		}
+	],
+	"system": [
+		{
+			"name": "Application",
+			"route": "admin.system.info",
+			"icon": "las la-info-circle",
+			"permission": "18"
+		},
+		{
+			"name": "Server",
+			"route": "admin.system.server.info",
+			"icon": "las la-server",
+			"permission": "18.1"
+		},
+		{
+			"name": "Cache",
+			"route": "admin.system.optimize",
+			"icon": "las la-broom",
+			"permission": "18.2"
+		},
+		{
+			"name": "Support",
+			"route": "admin.system.support",
+			"icon": "las la-headset",
+			"permission": "18.3"
+		}
+	],
+	"notification": [
+		{
+			"name": "Global",
+			"route": "admin.notification.global",
+			"icon": "las la-globe",
+			"permission": "15"
+		},
+		{
+			"name": "Email",
+			"route": "admin.notification.email.setting",
+			"icon": "las la-envelope",
+			"permission": "15.2"
+		},
+		{
+			"name": "SMS",
+			"route": "admin.notification.sms.setting",
+			"icon": "las la-sms",
+			"permission": "15.4"
+		},
+		{
+			"name": "Telegram",
+			"route": "admin.notification.telegram.setting",
+			"icon": "lab la-telegram-plane",
+			"permission": "15.6"
+		},
+		{
+			"name": "Templates",
+			"route": "admin.notification.templates",
+			"extra_route": [
+				"admin.notification.template.edit"
+			],
+			"icon": "las la-layer-group",
+			"permission": "15.8"
+		}
+	],
+	"recharge": [
+		{
+			"name": "All",
+			"route": "admin.recharge.index",
+			"icon": "las la-clipboard-list",
+			"permission": "4"
+		},
+		{
+			"name": "Used",
+			"route": "admin.recharge.used",
+			"icon": "las la-list-alt",
+			"permission": "4.2",
+			"action_key": "pending_ticket_count"
+		},
+		{
+			"name": "Unused",
+			"route": "admin.recharge.unused",
+			"icon": "las la-bars",
+			"permission": "4.3"
+		}
+	],
+	"extension": [
+		{
+			"name": "Templates",
+			"route": "admin.extension.templates",
+			"icon": "las la-inbox",
+			"permission": "17"
+		},
+		{
+			"name": "Plugins",
+			"route": "admin.extension.plugins",
+			"icon": "las la-puzzle-piece",
+			"permission": "17.2"
+		},
+		{
+			"name": "Upload",
+			"route": "admin.extension.upload",
+			"icon": "las la-cloud-upload-alt",
+			"permission": "17.3"
+		}
+	]
+}

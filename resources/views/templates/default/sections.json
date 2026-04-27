@@ -1,0 +1,330 @@
+{
+    "banner": {
+        "builder": true,
+        "no_selection":true,
+        "name": "Banner Section",
+        "content": {
+            "images":{
+                "image":{
+                    "size":"1920x1080"
+                }
+            },
+            "heading": "text",
+            "sub_heading": "text",
+            "button_name": "text",
+            "button_url": "text"
+        }
+    },
+    "brand":{
+        "builder":true,
+        "name":"Brand Section",
+        "no_selection":true,
+        "element":{
+            "images":{
+                "image":{
+                    "size":"150x50"
+                }
+            },
+            "modal":true
+        }
+    },
+    "choose_us":{
+        "builder":true,
+        "name":"Choose Us",
+        "content":{
+            "title":"text",
+            "heading":"text",
+            "sub_heading":"text"
+        },
+        "element":{
+            "icon":"icon",
+            "title":"text",
+            "content":"textarea",
+            "modal":true
+        }
+    },
+    "how_work":{
+        "builder":true,
+        "name":"How Work",
+        "content":{
+            "title":"text",
+            "heading":"text",
+            "sub_heading":"text"
+        },
+        "element":{
+            "icon":"icon",
+            "title":"text",
+            "content":"textarea",
+            "modal":true
+        }
+    },
+    "about_us":{
+        "builder":true,
+        "name":"About Us",
+        "content":{
+            "images":{
+                "image":{
+                    "size":"590x460"
+                }
+            },
+            "title":"text",
+            "heading":"text",
+            "sub_heading":"text"
+        },
+        "element":{
+            "icon":"icon",
+            "title":"text",
+            "content":"textarea",
+            "modal":true
+        }
+    },
+    "plan":{
+        "builder":true,
+        "name":"Plan Section",
+        "content":{
+            "title":"text",
+            "heading":"text",
+            "sub_heading":"text"
+        }
+    },
+    "achievement":{
+        "builder":true,
+        "name":"Achievement Section",
+        "content":{
+            "images":{
+                "image":{
+                    "size":"525x645"
+                }
+            },
+            "title":"text",
+            "heading":"text",
+            "sub_heading":"text"
+        },
+        "element":{
+            "year":"text",
+            "title":"text",
+            "content":"textarea",
+            "modal":true
+        }
+    },
+    "payment_method":{
+        "builder":true,
+        "name":"Payment Section",
+        "content":{
+            "title":"text",
+            "heading":"text",
+            "sub_heading":"text"
+        },
+        "element":{
+            "images":{
+                "image":{
+                    "size":"75x75"
+                }
+            },
+            "modal":true
+        }
+    },
+    "video_presentation":{
+        "builder":true,
+        "name":"Video Presentation",
+        "content":{
+            "images":{
+                "image":{
+                    "size":"625x640"
+                },
+                "ceo":{
+                    "size":"50x50"
+                }
+            },
+            "title":"text",
+            "heading":"text",
+            "ceo_name":"text",
+            "designation":"text",
+            "support_icon":"icon",
+            "support_title":"text",
+            "support_content":"text",
+            "youtube_link":"text",
+            "content":"textarea-nic"
+        }
+    },
+    "testimonial":{
+        "builder":true,
+        "name":"Testimonial Section",
+        "content":{
+            "title":"text",
+            "heading":"text",
+            "sub_heading":"text"
+        },
+        "element":{
+            "images":{
+                "image":{
+                    "size":"50x50"
+                }
+            },
+            "name":"text",
+            "designation":"text",
+            "comment":"textarea",
+            "star":"text",
+            "modal":true
+        }
+    },
+    "blog":{
+        "builder":true,
+        "name":"Blog Section",
+        "content":{
+            "title":"text",
+            "heading":"text",
+            "sub_heading":"text"
+        },
+        "element": {
+            "images":{
+                "image":{
+                    "size":"990x750",
+                    "thumb":"330x250"
+                }
+            },
+            "title": "text",
+            "description": "textarea-nic",
+            "modal": false
+        }
+
+    },
+    "faq": {
+        "builder": true,
+        "name": "FAQ Section",
+        "content": {
+            "title": "text",
+            "heading": "text",
+            "sub_heading": "text"
+        },
+        "element": {
+            "question": "text",
+            "answer": "textarea",
+            "modal": true
+        }
+    },
+    "cta":{
+        "builder":true,
+        "name":"Call to Action",
+        "content":{
+            "heading":"text",
+            "button_name":"text",
+            "button_url":"text"
+        }
+    },
+    "social_icon": {
+        "builder": true,
+        "no_selection": true,
+        "name": "Social Icons",
+        "element": {
+            "title": "text",
+            "social_icon": "icon",
+            "url": "text",
+            "modal": true
+        }
+    },
+    "footer": {
+        "builder": true,
+        "no_selection": true,
+        "name": "Footer",
+        "content": {
+            "title": "text",
+            "content": "text"
+        }
+    },
+    "policy_pages": {
+        "builder": true,
+        "no_selection":true,
+        "name": "Policy Pages",
+        "element": {
+            "title": "text",
+            "details": "textarea-nic",
+            "modal": false
+        }
+    },
+    "subscribe": {
+        "builder": true,
+        "no_selection":true,
+        "name": "Subscribe",
+        "content": {
+            "title": "text",
+            "content": "text"
+        }
+    },
+    "contact": {
+        "builder": true,
+        "no_selection":true,
+        "name": "Contact Page",
+        "content": {
+            "images":{
+                "image":{
+                    "size":"775x300"
+                }
+            },
+            "title": "text",
+            "heading": "text",
+            "sub_heading": "text",
+            "map_iframe_url": "text"
+        },
+        "element":{
+            "title":"text",
+            "icon":"icon",
+            "content":"text",
+            "modal":true
+        }
+    },
+    "register": {
+        "builder": true,
+        "no_selection":true,
+        "name": "Register Page",
+        "content": {
+            "images":{
+                "image":{
+                    "size":"960x940"
+                }
+            },
+            "title": "text",
+            "heading": "text",
+            "sub_heading": "text"
+        }
+    },
+    "login": {
+        "builder": true,
+        "no_selection":true,
+        "name": "Login Page",
+        "content": {
+            "images":{
+                "image":{
+                    "size":"960x940"
+                }
+            },
+            "title": "text",
+            "heading": "text",
+            "sub_heading": "text"
+        }
+    },
+    "breadcrumb": {
+        "builder": true,
+        "no_selection":true,
+        "name": "Breadcrumb Section",
+        "content": {
+            "images":{
+                "dashboard_breadcrumb":{
+                    "size":"1240x325"
+                },
+                "frontend_breadcrumb":{
+                    "size":"1920x360"
+                }
+            }
+        }
+    },
+    "user_notice": {
+        "builder": true,
+        "no_selection": true,
+        "name": "User Notice",
+        "content": {
+            "global_notice": "textarea",
+            "free_notice": "textarea"
+        }
+    }
+}

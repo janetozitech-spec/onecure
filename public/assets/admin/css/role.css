@@ -1,0 +1,120 @@
+.access-wrapper .submenu {
+	border-left: 1px solid #ebebeb;
+	margin-left: 20px;
+	margin-bottom: 20px;
+}
+
+.access-wrapper .submenu label {
+	padding-left: 20px;
+}
+
+.access-wrapper .subsubmenu {
+	border-left: 1px solid #ebebeb;
+	margin-left: 20px;
+	margin-bottom: 20px;
+}
+
+.access-wrapper .subsubmenu label {
+	padding-left: 20px;
+}
+
+.access-wrapper input[type="checkbox"] {
+	margin-right: 5px;
+	font-size: 18px;
+}
+
+.access-wrapper label {
+	display: flex;
+	align-items: center;
+}
+
+
+
+
+/* New Css */
+.access-wrapper {
+	position: relative;
+	z-index: 1;
+}
+
+.access-wrapper::before {
+	position: absolute;
+	content: "";
+	left: 6px;
+	top: 17px;
+	height: calc(100% - 17px);
+	width: 1px;
+	background-color: #ddd;
+	z-index: -1;
+}
+
+.access-wrapper .submenu {
+	border: 0;
+	margin-left: 0;
+	margin-bottom: 20px;
+	padding-left: 0;
+}
+
+.access-wrapper .submenu label {
+	margin-left: 27px;
+	padding-left: 0;
+}
+
+.submenu__label,
+.subsubmenu__label {
+	position: relative;
+	z-index: 1;
+}
+
+.submenu__label::before,
+.subsubmenu__label::before {
+	position: absolute;
+	content: "";
+	width: 20px;
+	height: 1px;
+	left: -20px;
+	top: 10px;
+	background-color: #ddd;
+	z-index: -1;
+}
+
+.access-wrapper .subsubmenu .subsubmenu__label {
+	margin-left: 32px;
+	padding-left: 0;
+}
+
+.access-wrapper .submenu {
+	position: relative;
+}
+
+.access-wrapper .submenu::before {
+	position: absolute;
+	content: "";
+	width: 1px;
+	height: calc(100% - 15px);
+	left: 32px;
+	top: 15px;
+	background-color: #ddd;
+}
+
+.access-wrapper .subsubmenu {
+	border-left: 0;
+	margin-left: 20px;
+	margin-bottom: 20px;
+}
+
+.access-wrapper:not(.access-wrapper .submenu) label {
+	margin-top: 5px;
+	margin-bottom: 15px;
+	padding-bottom: 0;
+	border-bottom: 0;
+}
+
+/* .card-columns {
+    -webkit-column-count: 3;
+    -moz-column-count: 3;
+    column-count: 3;
+    -webkit-column-gap: 1.25rem;
+    -moz-column-gap: 1.25rem;
+    column-gap: 1.25rem;
+} */
